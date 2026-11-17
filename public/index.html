@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf" content="__CSRF__">
+<title>predator 스킬 관리</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">◆</span> predator <small>Claude 스킬 관리</small></div>
+  <div id="status" class="status"></div>
+  <button id="scanBtn" class="primary">지금 추천 찾기</button>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="recs" class="on">이번 주 추천 <span id="badge" class="badge" hidden></span></button>
+  <button data-tab="compare">스킬 비교</button>
+  <button data-tab="mine">내 스킬</button>
+  <button data-tab="history">설치·교체 이력</button>
+  <button data-tab="settings">설정</button>
+</nav>
+<main id="main"></main>
+<div id="modal" class="modal" hidden><div class="sheet"><button class="x" id="modalX" aria-label="닫기">✕</button><div id="modalBody"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

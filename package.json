@@ -1,0 +1,13 @@
+{
+  "name": "predator",
+  "version": "1.0.0",
+  "description": "GitHub에서 Claude Code 스킬을 매주 찾아 추천하고, 승인한 스킬만 설치·교체하는 개인용 스킬 관리 앱",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "scan": "node cli.js scan",
+    "test": "node --test test/*.test.js"
+  }
+}
